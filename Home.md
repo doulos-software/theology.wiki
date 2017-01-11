@@ -1,5 +1,13 @@
 #Christian Theology
 
+[Dogma](Dogma)
+
+[Doctrine](Doctrine)
+
+[Didactae](Didactae)
+
+---
+
 [Accountability](Accountability)
 
 [Advancement](Advancement)
